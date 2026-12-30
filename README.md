@@ -1,14 +1,13 @@
-# RigPanel para Windows (versão de teste)
+# RigPanel para Windows
 
-Download temporário do agente do RigPanel para Windows, enquanto a versão da Microsoft Store não é publicada. Site: https://rigpanel.pages.dev
+O programa do PC que envia FPS, temperaturas e o resto para o app RigPanel no tablet ou celular. Site: https://rigpanel.pages.dev
 
 ## Como instalar
-1. Baixe o [RigPanel-win-x64.zip](https://github.com/edufigueiredos/rigpanel-download/releases/latest/download/RigPanel-win-x64.zip) (86 MB; também na seção **Releases**).
-2. Descompacte numa pasta sua (por exemplo, `C:\RigPanel`).
-3. Clique com o botão direito em `PainelPc.Agent.exe` e escolha **Executar como administrador** (o FPS e os sensores precisam disso).
-4. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo**. O programa ainda não tem assinatura de código.
-5. No tablet ou celular, abra o app RigPanel e pareie com o código que aparece no PC.
+1. Baixe o [RigPanel-Setup.exe](https://github.com/edufigueiredos/rigpanel-download/releases/latest/download/RigPanel-Setup.exe) e abra.
+2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo**. O instalador ainda não tem assinatura de código.
+3. O RigPanel abre e mostra o que falta liberar. Para FPS e temperaturas, clique em **Abrir como administrador** e aceite a permissão do Windows.
+4. No tablet ou celular, instale o [RigPanel pela Google Play](https://play.google.com/store/apps/details?id=dev.edufigueiredos.rigpanel) (por enquanto só no Brasil) e pareie com o código que aparece no PC.
 
-Temperatura da CPU e ventoinhas precisam do PawnIO, instalado à parte (https://pawnio.eu).
+Precisa do Windows 10 ou 11.
 
 Privacidade: https://rigpanel.pages.dev/privacidade
